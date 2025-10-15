@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>💌 Untukmu, My Love</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg1: #ffe6eb;
+      --bg2: #fff9fb;
+      --accent: #ff6b9a;
+      --text: #3b2a2a;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      height: 100%;
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg1), var(--bg2));
+    }
+    .letter {
+      max-width: 760px;
+      margin: 40px auto;
+      padding: 40px;
+      background: rgba(255, 255, 255, 0.7);
+      backdrop-filter: blur(6px);
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      animation: fadeIn 1.4s ease-out both;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      color: var(--accent);
+      font-size: 1.6rem;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    p {
+      line-height: 1.7;
+      font-size: 1.02rem;
+      margin: 0 0 14px;
+      opacity: 0;
+      animation: fadeText 0.8s ease forwards;
+    }
+    p:nth-child(n) { animation-delay: calc(0.15s * var(--i)); }
+    @keyframes fadeIn { from {opacity: 0; transform: translateY(10px);} to {opacity: 1; transform: none;} }
+    @keyframes fadeText { to { opacity: 1; } }
+    .signature {
+      text-align: right;
+      margin-top: 28px;
+      font-weight: 600;
+      color: #6a3b3b;
+      opacity: 0;
+      animation: fadeText 0.8s ease forwards 2.4s;
+    }
+    .float-wrap {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .heart-blob {
+      position: absolute;
+      bottom: -10px;
+      opacity: 0;
+      animation: rise 8s linear infinite;
+    }
+    .heart-blob::before {
+      content: '❤';
+      font-size: 18px;
+    }
+    .heart-blob:nth-child(1) { left: 10%; animation-delay: 0s; }
+    .heart-blob:nth-child(2) { left: 30%; animation-delay: 2s; }
+    .heart-blob:nth-child(3) { left: 50%; animation-delay: 1s; }
+    .heart-blob:nth-child(4) { left: 70%; animation-delay: 3s; }
+    .heart-blob:nth-child(5) { left: 90%; animation-delay: 1.5s; }
+    @keyframes rise {
+      0% { opacity: 0; transform: translateY(20px) scale(0.7); }
+      10% { opacity: 1; }
+      50% { transform: translateY(-40vh) scale(1); }
+      90% { opacity: 0.3; }
+      100% { opacity: 0; transform: translateY(-80vh) scale(1.1); }
+    }
+  </style>
+</head>
+<body>
+  <div class="letter">
+    <h1>💌 to: my favorite human, my love</h1>
+    <p>hi, sayang</p>
+    <p>happy birthday, my love. another year, another blessing, another reason to love you deeper than before.</p>
+    <p>tau ngga? hari ini tuh bukan cuma spesial karena kamu lahir, tapi juga karena dunia dikasih satu alasan buat jadi lebih indah — you. ibarat senja yang selalu dinanti, kamu tuh versi paling hangat dari segalanya.</p>
+    <p>aku bersyukur banget kamu lahir, karena kalo ngga, gimana aku bisa nemuin seseorang sebaik, sehangat, dan sekuat kamu? semesta bener-bener baik karena ngenalin aku ke kamu.</p>
+    <p>dimataku, kamu selalu spesial, bahkan di hari biasa sekalipun — apalagi hari ini.</p>
+    <p>hari ini aku cuma bisa nitip doa dari jauh. semoga di umur kamu yang baru ini: kamu makin dewasa, makin berani ngambil langkah, makin bisa berdamai sama diri sendiri, makin kuat, makin tenang, dan selalu sehat.</p>
+    <p>semoga semua urusan kamu dilancarkan, dan yang paling penting: semoga kamu makin yakin kalau kamu pantas dicintai, dihargai, dan disayang tanpa tapi.</p>
+    <p>remember this: you deserve all the love, all the kindness, and all the happiness this world can offer.</p>
+    <p>ibadahnya jangan ditinggal ya, sayang. selalu inget Allah, karena dari-Nya datang semua kekuatan dan ketenangan itu.</p>
+    <p>semoga mimpi-mimpi kamu datang satu-satu. yang belum kesampaian, semoga didekatkan. dan semoga kamu selalu dikelilingi orang-orang yang tulus, contohnya aku (iyain aja wkwk).</p>
+    <p>penting nih: semoga kamu terus jadi pribadi yang adil, bijaksana, dan ngga lalai ngasih cinta kamu ke aku (kalau ngga, siap-siap aku tuntut di pengadilan rindu wkwkw).</p>
+    <p>kuliah yang rajin ya, sayang. bukan cuma buat nilai, tapi buat masa depan kamu juga. aku percaya sama kamu, dan aku bakal selalu dukung kamu — lewat doa, semangat, dan chat randomku yang nggak jelas hahaha.</p>
+    <p>kalau nanti kamu cape, jangan lupa istirahat, jangan terlalu keras sama diri sendiri. you’re doing great, and i’m proud of you.</p>
+    <p>please take care of your heart, your mind, and your health — for me.</p>
+    <p>let this year be your softest chapter yet. full of joy, growth, and peace.</p>
+    <div class="signature">love you always,<br>raffa<br><small>(cowok kamu yang paling ganteng & paling cinta kamu)</small></div>
+  </div>
+  <div class="float-wrap">
+    <div class="heart-blob"></div>
+    <div class="heart-blob"></div>
+    <div class="heart-blob"></div>
+    <div class="heart-blob"></div>
+    <div class="heart-blob"></div>
+  </div>
+</body>
+</html>
